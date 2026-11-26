@@ -1,0 +1,6 @@
+SHOW TABLES
+SHOW DATABASES;
+SHOW TABLES FROM employee;
+SELECT * FROM Employees;
+
+DESCRIBE Employees;
